@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "veriatiana",
+  "owner": {
+    "name": "Veriatiana"
+  },
+  "description": "Practical Claude Code plugins and reference workflows by Veriatiana.",
+  "plugins": [
+    {
+      "name": "veriatiana-claude-agent-development-kit",
+      "displayName": "Veriatiana Agent Development Kit",
+      "source": "./plugins/veriatiana-claude-agent-development-kit",
+      "description": "A layered Claude Code workflow with reusable skills, bounded subagents, and a safe deterministic guardrail.",
+      "category": "development",
+      "tags": ["development", "code-review", "testing", "workflow", "guardrails"],
+      "strict": true
+    }
+  ]
+}

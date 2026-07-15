@@ -1,0 +1,39 @@
+# Project Instructions
+
+## Product purpose
+
+Describe what the project does and what outcome it must preserve.
+
+## Authoritative sources
+
+List the files, schemas, specifications, or tests that override older context.
+
+## Architecture boundaries
+
+- Define allowed dependency direction.
+- Define responsibilities that must remain separate.
+- Record prohibited shortcuts only when they are durable.
+
+## Repository map
+
+- `path/` - purpose
+
+## Working rules
+
+1. Read authoritative files before editing.
+2. Make the smallest complete change.
+3. Keep unrelated behavior unchanged.
+4. Report assumptions and uncertainty.
+
+## Verification
+
+```text
+Insert focused test, lint, type-check, and build commands here.
+```
+
+## Definition of done
+
+- requested behavior exists
+- relevant checks pass
+- documentation matches behavior
+- remaining risks are stated

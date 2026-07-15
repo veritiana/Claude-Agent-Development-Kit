@@ -1,0 +1,18 @@
+{
+  "description": "Non-mutating guardrail that reports unresolved merge-conflict markers after Claude writes or edits a text file.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/check_conflict_markers.py"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
